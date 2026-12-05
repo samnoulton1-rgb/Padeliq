@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:47:37+00:00",
+  "generated_at": "2026-12-05T13:28:39+00:00",
   "refresh_interval_days": 3,
   "source": "OpenStreetMap contributors via Overpass API",
   "source_url": "https://www.openstreetmap.org/copyright",
@@ -153,6 +153,17 @@
       "source": "https://www.openstreetmap.org/way/1347753660",
       "latitude": 51.556369,
       "longitude": -0.282538
+    },
+    {
+      "name": "Padelstars Chigwell",
+      "region": "Outer London",
+      "area": "Location available on source map",
+      "courts": "See venue",
+      "setting": "Covered",
+      "website": "https://www.openstreetmap.org/way/1589166321",
+      "source": "https://www.openstreetmap.org/way/1589166321",
+      "latitude": 51.618091,
+      "longitude": 0.061412
     }
   ]
 }
